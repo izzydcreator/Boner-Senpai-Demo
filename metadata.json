@@ -1,0 +1,6 @@
+{
+  "name": "Boner Senpai",
+  "description": "Playful, dark-humor, local-only gamified habit tracker with streaks, XP, estimates, cheeky roasts, and a companion MV3 extension bridge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

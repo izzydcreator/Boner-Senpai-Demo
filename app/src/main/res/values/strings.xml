@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Boner Senpai</string>
+    <string name="app_tagline">Your MVP senpai for the regular boner.</string>
+    <string name="privacy_note_short">Local-only. Zero backend. Tracks only domain + duration — no page content, no keystrokes, no media.</string>
+    <string name="estimate_disclaimer">Playful estimates only — not scientific or medical facts.</string>
+    <string name="age_gate_title">18+ Check, Senpai Rules</string>
+    <string name="age_gate_subtitle">This cheeky habit arcade is strictly for adults 18 and older.</string>
+    <string name="age_gate_exit_title">Come back when you\'re 18+</string>
+    <string name="age_gate_exit_body">No hard feelings, rookie. Boner Senpai only roasts consenting adults.</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_badges">Badges</string>
+    <string name="nav_bridge">Extension</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_log_manual">Log Offline</string>
+    <string name="cd_app_mascot">Boner Senpai mascot badge</string>
+    <string name="cd_onboarding_hero">Floating neon bean sprouts in a dark arcade</string>
+    <string name="cd_quote_vault_art">Glowing wireframe globe with tiny floating seedlings</string>
+    <string name="cd_clean_streak_trophy">Golden crown hovering over a glowing green bean sprout</string>
+</resources>
